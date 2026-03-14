@@ -1,0 +1,15 @@
+CLAUDE.MD
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.python-version
+.venv/
+.DS_Store
